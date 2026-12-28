@@ -9,7 +9,15 @@ export default async function UsersPage() {
 	await requireUser(["admin"])
 
 	const users = await db
-		.select({ id: user.id, name: user.name, email: user.email, role: user.role, banned: user.banned })
+		.select({
+			id: user.id,
+			name: user.name,
+			email: user.email,
+			role: user.role,
+			banned: user.banned,
+			kmuttId: user.kmuttId,
+			kmuttType: user.kmuttType,
+		})
 		.from(user)
 		.orderBy(user.role)
 

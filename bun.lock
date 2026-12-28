@@ -27,6 +27,7 @@
         "dotenv": "^16.5.0",
         "drizzle-orm": "^0.43.1",
         "i18n-iso-countries": "^7.14.0",
+        "kmutt-msft-graphapi-mapping": "^0.1.0",
         "lucide-react": "^0.511.0",
         "next": "15.3.2",
         "next-themes": "^0.4.6",
@@ -568,6 +569,8 @@
     "json-parse-even-better-errors": ["json-parse-even-better-errors@2.3.1", "", {}, "sha512-xyFwyhro/JEof6Ghe2iz2NcXoj2sloNsWr/XsERDK/oiPCfaNhl5ONfp+jQdAZRQQ0IJWNzH9zIZF7li91kh2w=="],
 
     "json-schema-traverse": ["json-schema-traverse@1.0.0", "", {}, "sha512-NM8/P9n3XjXhIZn1lLhkFaACTOURQXjWhV4BA/RnOv8xvgqtqpAX9IO4mRQxSx1Rlo4tqzeqb0sOlruaOy3dug=="],
+
+    "kmutt-msft-graphapi-mapping": ["kmutt-msft-graphapi-mapping@0.1.0", "", {}, "sha512-RJuf1wVgu4exZCaniyuPtCRxymxWFxpCXPRofBFDtp/y6HuZPEvcSotgatb9lXEx9P12MvliJU1OWUZymWTKSw=="],
 
     "kysely": ["kysely@0.29.8", "", {}, "sha512-ixHU1H4R+LeC5Y0nAhYgiGRFpFRHm2DXKEmJSs/vbes9sKXyssyzxzE/NYiOJX5fY0BL28biCre3GqlCqUwyXQ=="],
 

@@ -72,6 +72,9 @@ export const user = pgTable("user", {
 	banned: boolean("banned").default(false).notNull(),
 	banReason: text("ban_reason"),
 	banExpires: timestamp("ban_expires"),
+	// from Microsoft Graph on sign-in: onPremisesSamAccountName (student ID or staff username)
+	kmuttId: text("kmutt_id"),
+	kmuttType: text("kmutt_type").$type<"student" | "staff">(),
 })
 
 export const invite = pgTable("invite", {
