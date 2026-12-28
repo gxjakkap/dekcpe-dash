@@ -147,12 +147,13 @@ function UserActions({ user }: { user: UserRow }) {
 }
 
 const columns: ColumnDef<UserRow>[] = [
-	{ accessorKey: "name", header: "Name" },
+	{ accessorKey: "name", header: "Name", size: 320 },
 	{ accessorKey: "email", header: "Email" },
 	{ accessorKey: "kmuttId", header: "KMUTT ID", cell: ({ row }) => row.original.kmuttId ?? "—" },
 	{
 		accessorKey: "kmuttType",
 		header: "Type",
+		size: 100,
 		cell: ({ row }) => (row.original.kmuttType ? TYPE_LABELS[row.original.kmuttType] : "—"),
 	},
 	{
@@ -166,6 +167,7 @@ const columns: ColumnDef<UserRow>[] = [
 	{
 		accessorKey: "banned",
 		header: "Status",
+		size: 100,
 		cell: ({ row }) =>
 			row.original.banned ? (
 				<Badge variant="destructive">Banned</Badge>
@@ -176,6 +178,7 @@ const columns: ColumnDef<UserRow>[] = [
 	{
 		id: "action",
 		header: "Action",
+		size: 100,
 		cell: ({ row }) => <UserActions user={row.original} />,
 	},
 ]
