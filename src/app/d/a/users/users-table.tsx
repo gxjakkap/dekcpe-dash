@@ -38,7 +38,11 @@ interface UserRow {
 	email: string
 	role: string
 	banned: boolean
+	kmuttId: string | null
+	kmuttType: "student" | "staff" | null
 }
+
+const TYPE_LABELS = { student: "Student", staff: "Staff" }
 
 const roleLabel = (role: string) => ROLE_LABELS[role as ROLES] ?? role
 
@@ -145,6 +149,12 @@ function UserActions({ user }: { user: UserRow }) {
 const columns: ColumnDef<UserRow>[] = [
 	{ accessorKey: "name", header: "Name" },
 	{ accessorKey: "email", header: "Email" },
+	{ accessorKey: "kmuttId", header: "KMUTT ID", cell: ({ row }) => row.original.kmuttId ?? "—" },
+	{
+		accessorKey: "kmuttType",
+		header: "Type",
+		cell: ({ row }) => (row.original.kmuttType ? TYPE_LABELS[row.original.kmuttType] : "—"),
+	},
 	{
 		accessorKey: "role",
 		header: "Role",
